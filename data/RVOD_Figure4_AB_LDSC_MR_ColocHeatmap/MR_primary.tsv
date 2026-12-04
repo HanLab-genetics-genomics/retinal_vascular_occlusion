@@ -1,0 +1,21 @@
+retinal_trait	external_trait	direction	method	nsnp	b	se	pval	FDR
+RAO	Essential_hypertension	trait_to_retinal	Inverse variance weighted	317	0.391855280655658	0.0633519244112515	6.19558104177135e-10	4.18821278423743e-07
+RAO	Hypertension	trait_to_retinal	Inverse variance weighted	233	0.359652675645805	0.0670489150598933	8.1383469652637e-08	2.75076127425913e-05
+RAO	Coronary_atherosclerosis	trait_to_retinal	Inverse variance weighted	162	0.318149349719663	0.0676533853512581	2.56822100861408e-06	0.000578705800607705
+RAO	Other_chronic_ischemic_heart_disease_unspecified	trait_to_retinal	Inverse variance weighted	130	0.326848742535303	0.0714765428603435	4.81223506209804e-06	0.000813267725494569
+RAO	Hyperlipidemia	trait_to_retinal	Inverse variance weighted	112	0.297936994402786	0.0667864043831449	8.15618772311582e-06	0.00110271658016526
+RAO	Disorders_of_lipoid_metabolism	trait_to_retinal	Inverse variance weighted	101	0.287877551581514	0.0672723387256661	1.87494133937782e-05	0.00200200285107941
+RAO	Atherosclerosis_of_the_extremities	trait_to_retinal	Inverse variance weighted	19	0.401615687207891	0.0943452824961075	2.07307987537808e-05	0.00200200285107941
+RAO	Ischemic_Heart_Disease	trait_to_retinal	Inverse variance weighted	149	0.342767239652596	0.0834313188809938	3.98450800627136e-05	0.0033669092652993
+RAO	Peripheral_vascular_disease	trait_to_retinal	Inverse variance weighted	24	0.548867263974698	0.136394035157957	5.71864387469721e-05	0.00429533695477257
+RAO	Type_2_diabetes_with_ophthalmic_manifestations	trait_to_retinal	Inverse variance weighted	57	0.226428222049082	0.0587350020632526	0.000115691063775981	0.00755392880158666
+RAO	Systolic_Blood_Pressure	trait_to_retinal	Inverse variance weighted	379	0.367776555798473	0.0957694018079346	0.000122918959789132	0.00755392880158666
+RAO	Diabetic_retinopathy	trait_to_retinal	Inverse variance weighted	61	0.218522047954974	0.0577971074081111	0.000156295406985206	0.0083834941504031
+RAO	Peripheral_vascular_disease_unspecified	trait_to_retinal	Inverse variance weighted	26	0.508118688223097	0.134668172976753	0.000161221041353906	0.0083834941504031
+RAO	Occlusion_and_stenosis_of_precerebral_arteries	trait_to_retinal	Inverse variance weighted	33	0.294116064312508	0.0823912892094963	0.000357326049397982	0.0142868956256657
+RAO	Ill-defined_descriptions_and_complications_of_heart_disease	trait_to_retinal	Wald ratio	1	1.8044040689128	0.505674134180044	0.000359285836740112	0.0142868956256657
+RAO	Rheumatic_disease_of_the_heart_valves	trait_to_retinal	Wald ratio	1	1.25112754366206	0.350621486777799	0.000359285836740112	0.0142868956256657
+RAO	Cardiac_arrest	trait_to_retinal	Wald ratio	1	1.0066095912878	0.282096700124647	0.000359285836740113	0.0142868956256657
+RAO	Hypertensive_heart_and_or_renal_disease	trait_to_retinal	Inverse variance weighted	16	0.61522055226622	0.175476949677087	0.000454911127779756	0.017084440132173
+RAO	Angina_pectoris	trait_to_retinal	Inverse variance weighted	120	0.252377015017518	0.0731353629208543	0.000558884991274025	0.0198809417437193
+RAO	Type_2_diabetes_with_neurological_manifestations	trait_to_retinal	Inverse variance weighted	75	0.280494505612432	0.0818058856514978	0.000606297470889286	0.0198809417437193
